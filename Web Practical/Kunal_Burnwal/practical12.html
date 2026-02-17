@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditions & Loops</title>
+</head>
+<body>
+    <h2>JS  Conditional Statements & Looping</h2>
+    <script>
+        let age = parseInt(prompt("Enter your age:"));                       // a) Check eligibility to vote
+        if (age >= 18) {
+            document.write("You are eligible to vote.<br><br>");
+        } else {
+            document.write("You are NOT eligible to vote.<br><br>");
+        }
+        let num = parseInt(prompt("Enter a number to check even/odd:"));   // b) Even or Odd
+        if (num % 2 === 0) {
+            document.write("The number " + num + " is EVEN.<br><br>");
+        } else {
+            document.write("The number " + num + " is ODD.<br><br>");
+        }
+        let sum1 = 0;                                                      // c) Sum of first 10 natural numbers (1-10)
+        for (let i = 1; i <= 10; i++) {
+            sum1 += i;
+        }
+        document.write("Sum of first 10 natural numbers = " + sum1 + "<br><br>");
+        let sum2 = 0;                                                     // d) Sum of first 10 even numbers (2,4,...20)
+        let i = 2;
+        let count = 0;
+        while (count < 10) {
+            sum2 += i;
+            i += 2;
+            count++;
+        }
+        document.write("Sum of first 10 EVEN numbers = " + sum2 + "<br><br>");
+        let p = parseInt(prompt("Enter a number to check prime:"));         // e) Check if number is PRIME
+        let prime = true;
+        if (p <= 1) {
+            prime = false;
+        } else {
+            let j = 2;
+            do {
+                if (p % j === 0 && j !== p) {
+                    prime = false;
+                }
+                j++;
+            } while (j < p);
+        }
+        if (prime) {
+            document.write(p + " is a PRIME number.<br>");
+        } else {
+            document.write(p + " is NOT a prime number.<br>");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+#main-title {
+  text-align: center;
+  color: rgb(4, 4, 45);
+}
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+}
+.intro p {
+  font-style: italic;
+  color: rgb(9, 131, 118);
+}
+.examples h2,
+.examples p {
+  color: rgb(241, 162, 26);
+  margin-bottom: 10px;
+}
+
+* {
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}

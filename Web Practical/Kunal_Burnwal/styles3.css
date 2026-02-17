@@ -1,0 +1,88 @@
+/* Universal styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Base mobile-first styles */
+body {
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 1rem;
+}
+
+.header {
+  text-align: center;
+  padding: 1.5rem 0;
+  background-color: #020c33;
+  color: white;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.main-content {
+  margin-top: 1rem;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background-color: #f2f2f2;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  background-color: #333;
+  color: white;
+}
+/* Media queries for larger screens */
+@media (min-width: 600px) {
+  body {
+    font-size: 18px;
+  }
+  .nav ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .card {
+    flex: 1 1 calc(33% - 1rem);
+  }
+}
+@media (min-width: 900px) {
+  body {
+    font-size: 20px;
+  }
+  .card {
+    flex: 1 1 calc(30% - 1rem);
+  }
+}
